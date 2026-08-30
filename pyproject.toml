@@ -1,0 +1,20 @@
+[project]
+name = "aula-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Pinheiro", email = "matheus.pinheiro.labcomu@imd.ufrn.br" }
+]
+requires-python = ">=3.14.6"
+dependencies = [
+    "mcp[cli]>=2,<3",
+    "ruff>=0.16.5",
+]
+
+[project.scripts]
+aula-mcp = "aula_mcp:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
